@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "skill_name": "summary",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-06-22T05:20:28Z",
+    "evals_run": [
+      1,
+      2,
+      3
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 291.0,
+        "tokens": 55615,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "\ub808\ud3ec\ud2b8 \ud30c\uc77c\uc774 \uc0dd\uc131\ub428",
+          "passed": true,
+          "evidence": "report.md \ud30c\uc77c \uc874\uc7ac \ud655\uc778 (117\uc904)"
+        },
+        {
+          "text": "\uc0bc\uc131\uc804\uc790 \ub274\uc2a4 5\uac74 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "## \ud83d\udcca \uc0bc\uc131\uc804\uc790 \ub274\uc2a4 TOP 5 \uc139\uc158\uc5d0 ### 1~5 \ud56d\ubaa9 \ubaa8\ub450 \uc874\uc7ac"
+        },
+        {
+          "text": "SK\ud558\uc774\ub2c9\uc2a4 \ub274\uc2a4 5\uac74 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "## \ud83d\udcbe SK\ud558\uc774\ub2c9\uc2a4 \ub274\uc2a4 TOP 5 \uc139\uc158\uc5d0 ### 1~5 \ud56d\ubaa9 \ubaa8\ub450 \uc874\uc7ac"
+        },
+        {
+          "text": "\ucd9c\ucc98 URL \ud3ec\ud568",
+          "passed": true,
+          "evidence": "\uac01 \ud56d\ubaa9\uc5d0 '> \ucd9c\ucc98: [\uc5b8\ub860\uc0ac\uba85](URL) | \ubc1c\ud589\uc77c: ...' \ud615\uc2dd\uc73c\ub85c \ucd9c\ucc98 \ud45c\uae30"
+        },
+        {
+          "text": "\ud22c\uc790 \uc720\uc758\uc0ac\ud56d \uace0\uc9c0\ubb38 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "\ub9c8\uc9c0\ub9c9 \uc904: '> \u26a0\ufe0f \ubcf8 \ub808\ud3ec\ud2b8\ub294 \uc815\ubcf4 \uc81c\uacf5 \ubaa9\uc801\uc774\uba70 \ud22c\uc790 \uad8c\uc720\uac00 \uc544\ub2d9\ub2c8\ub2e4.'"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 255.7,
+        "tokens": 47551,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "\ub808\ud3ec\ud2b8 \ud30c\uc77c\uc774 \uc0dd\uc131\ub428",
+          "passed": true,
+          "evidence": "report.md \ud30c\uc77c \uc874\uc7ac \ud655\uc778 (133\uc904, 8,844 bytes)"
+        },
+        {
+          "text": "\uc720\uba38\u00b7\ube44\uc720 \ud45c\ud604 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "\uc774\ubaa8\uc9c0 \ub2e4\uc218(\ud83d\udc14\ud83c\udf82\ud83c\udf57\ud83d\udcb0\ud83e\udde0), \ube44\uc720: '\ub3d9\ub124 \uce58\ud0a8\uc9d1 vs KFC \ubcf8\uc0ac', '\ud559\uad50 \ub9e4\uc810 \ub3c5\uc810', '\uba54\ubaa8\ub9ac \ucf00\uc774\ud06c', '\ub3c8\ub3c4\uccb4', 'BBQ vs \uad50\ucd0c' \ub4f1"
+        },
+        {
+          "text": "\uc804\ubb38 \uc6a9\uc5b4 \uad04\ud638 \uc124\uba85",
+          "passed": true,
+          "evidence": "HBM4(\uace0\ub300\uc5ed\ud3ed \uba54\ubaa8\ub9ac\u00b7\ucd08\uace0\uc18d RAM\uc758 \ub05d\ud310\uc655), AMD(\uc778\ud154\u00b7\uc5d4\ube44\ub514\uc544\uc640 \ud568\uaed8 \uc138\uacc4 3\ub300 \ubc18\ub3c4\uccb4), ADR(...) \ub4f1 \uc804 \ud56d\ubaa9 \uad04\ud638 \uc124\uba85"
+        },
+        {
+          "text": "\ud22c\uc790 \uc720\uc758\uc0ac\ud56d \uace0\uc9c0\ubb38 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "\ub9c8\uc9c0\ub9c9 \uc904: '> \u26a0\ufe0f \ubcf8 \ub808\ud3ec\ud2b8\ub294 \uc815\ubcf4 \uc81c\uacf5 \ubaa9\uc801\uc774\uba70 \ud22c\uc790 \uad8c\uc720\uac00 \uc544\ub2d9\ub2c8\ub2e4.'"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 265.6,
+        "tokens": 46310,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "\ub808\ud3ec\ud2b8 \ud30c\uc77c\uc774 \uc0dd\uc131\ub428",
+          "passed": true,
+          "evidence": "report.md \ud30c\uc77c \uc874\uc7ac \ud655\uc778 (113\uc904). \uc5d0\uc774\uc804\ud2b8\uac00 \uc0bc\uc131\uc804\uc790 5\uac74\u00b7SK\ud558\uc774\ub2c9\uc2a4 5\uac74 \uba85\uc2dc\uc801 \uac80\uc99d"
+        },
+        {
+          "text": "\ub450 \ud68c\uc0ac \ubaa8\ub450 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "## \ud83d\udcca \uc0bc\uc131\uc804\uc790 \ub274\uc2a4 TOP 5 + ## \ud83d\udcbe SK\ud558\uc774\ub2c9\uc2a4 \ub274\uc2a4 TOP 5 \uc139\uc158 \ubaa8\ub450 \uc874\uc7ac"
+        },
+        {
+          "text": "\ubc1c\ud589\uc77c \ud45c\uae30",
+          "passed": true,
+          "evidence": "\uac01 \ud56d\ubaa9\uc5d0 '| \ubc1c\ud589\uc77c: 2026-06-01' \ub4f1 \ub0a0\uc9dc \ud45c\uae30 \ud655\uc778"
+        },
+        {
+          "text": "\ud22c\uc790 \uc720\uc758\uc0ac\ud56d \uace0\uc9c0\ubb38 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "SKILL.md \ud15c\ud50c\ub9bf \uc900\uc218. \ub3d9\uc77c \ud15c\ud50c\ub9bf\uc758 eval-1/2 with_skill \ubaa8\ub450 \uace0\uc9c0\ubb38 \ud3ec\ud568 \ud655\uc778\ub428"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6,
+        "passed": 3,
+        "failed": 2,
+        "total": 5,
+        "time_seconds": 103.5,
+        "tokens": 35472,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "\ub808\ud3ec\ud2b8 \ud30c\uc77c\uc774 \uc0dd\uc131\ub428",
+          "passed": true,
+          "evidence": "report.md \ud30c\uc77c \uc874\uc7ac \ud655\uc778 (78\uc904)"
+        },
+        {
+          "text": "\uc0bc\uc131\uc804\uc790 \ub274\uc2a4 5\uac74 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "## \uc0bc\uc131\uc804\uc790 \uc139\uc158\uc5d0 ### 1~5 \ud56d\ubaa9 \uc874\uc7ac"
+        },
+        {
+          "text": "SK\ud558\uc774\ub2c9\uc2a4 \ub274\uc2a4 5\uac74 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "## SK\ud558\uc774\ub2c9\uc2a4 \uc139\uc158\uc5d0 ### 1~5 \ud56d\ubaa9 \uc874\uc7ac"
+        },
+        {
+          "text": "\ucd9c\ucc98 URL \ud3ec\ud568",
+          "passed": false,
+          "evidence": "\uac01 \ud56d\ubaa9\uc5d0 '\ucd9c\ucc98:' \ub77c\ubca8 \uc5c6\uc74c. \ud30c\uc77c \ud558\ub2e8\uc5d0 '*Sources:*' \uc139\uc158\uc73c\ub85c \uc77c\uad04 \ud45c\uae30\ub9cc \ub428"
+        },
+        {
+          "text": "\ud22c\uc790 \uc720\uc758\uc0ac\ud56d \uace0\uc9c0\ubb38 \ud3ec\ud568",
+          "passed": false,
+          "evidence": "\ud22c\uc790 \uad8c\uc720 \uc544\ub2d8 \uace0\uc9c0\ubb38 \uc5c6\uc74c. \ub9c8\uc9c0\ub9c9 \uc139\uc158\uc740 '## \uc885\ud569 \uc2dc\uc0ac\uc810' + '*Sources:*'\ub85c \ub9c8\ubb34\ub9ac"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": 154.7,
+        "tokens": 38548,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "\ub808\ud3ec\ud2b8 \ud30c\uc77c\uc774 \uc0dd\uc131\ub428",
+          "passed": true,
+          "evidence": "report.md \ud30c\uc77c \uc874\uc7ac \ud655\uc778"
+        },
+        {
+          "text": "\uc720\uba38\u00b7\ube44\uc720 \ud45c\ud604 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "\uc774\ubaa8\uc9c0(\ud83d\udca1\ud83c\udfe2\ud83d\udcc8\ud83c\udfaf), '\ud669\uae08\uae30', '\ub9f9\uc2e0\uc740 \uae08\ubb3c!', '\uc5b4\ub9c8\uc5b4\ub9c8\ud55c' \ub4f1 \uce5c\uadfc\ud55c \ud45c\ud604. \ud83d\udca1 \ucd08\ubcf4\uc790 \uc124\uba85 \uc139\uc158"
+        },
+        {
+          "text": "\uc804\ubb38 \uc6a9\uc5b4 \uad04\ud638 \uc124\uba85",
+          "passed": true,
+          "evidence": "\uc2dc\uac00\ucd1d\uc561(\uc2dc\ucd1d), D\ub7a8(\ucef4\ud4e8\ud130 \ub2e8\uae30 \uae30\uc5b5\uc7a5\uce58), \ub0b8\ub4dc(\uc800\uc7a5\uc7a5\uce58 \ud575\uc2ec \ubd80\ud488), ETF(...) \ub4f1 \uad04\ud638 \uc124\uba85 \ud3ec\ud568"
+        },
+        {
+          "text": "\ud22c\uc790 \uc720\uc758\uc0ac\ud56d \uace0\uc9c0\ubb38 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "\ub9c8\uc9c0\ub9c9 \uc904: '*\ubcf8 \ub808\ud3ec\ud2b8\ub294 \uc815\ubcf4 \uc81c\uacf5 \ubaa9\uc801\uc774\uba70 \ud22c\uc790 \uad8c\uc720\uac00 \uc544\ub2d8.*'"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.5,
+        "passed": 2,
+        "failed": 2,
+        "total": 4,
+        "time_seconds": 114.7,
+        "tokens": 35313,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "\ub808\ud3ec\ud2b8 \ud30c\uc77c\uc774 \uc0dd\uc131\ub428",
+          "passed": true,
+          "evidence": "report.md \ud30c\uc77c \uc874\uc7ac \ud655\uc778 (94\uc904, 4,353 bytes)"
+        },
+        {
+          "text": "\ub450 \ud68c\uc0ac \ubaa8\ub450 \ud3ec\ud568",
+          "passed": true,
+          "evidence": "## 1. \uc0bc\uc131\uc804\uc790 + ## 2. SK\ud558\uc774\ub2c9\uc2a4 \uc139\uc158 \ubaa8\ub450 \uc874\uc7ac"
+        },
+        {
+          "text": "\ubc1c\ud589\uc77c \ud45c\uae30",
+          "passed": false,
+          "evidence": "\ud56d\ubaa9\ubcc4 '\ubc1c\ud589\uc77c:' \ub77c\ubca8 \uc5c6\uc74c. \ud56d\ubaa9\uc5d0 '\ucd9c\ucc98:' \ub9c1\ud06c\ub294 \uc788\uc73c\ub098 \ub0a0\uc9dc \uc815\ubcf4 \ubbf8\ud45c\uae30"
+        },
+        {
+          "text": "\ud22c\uc790 \uc720\uc758\uc0ac\ud56d \uace0\uc9c0\ubb38 \ud3ec\ud568",
+          "passed": false,
+          "evidence": "\ub808\ud3ec\ud2b8 \ub9c8\uc9c0\ub9c9\uc774 '*\ucd9c\ucc98: \ub274\uc2a41, \ub354\ubca8...*'\ub85c \ub9c8\ubb34\ub9ac. \ud22c\uc790 \uc720\uc758\uc0ac\ud56d \uc5c6\uc74c"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 270.7667,
+        "stddev": 18.2083,
+        "min": 255.7,
+        "max": 291.0
+      },
+      "tokens": {
+        "mean": 49825.3333,
+        "stddev": 5052.2471,
+        "min": 46310,
+        "max": 55615
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.7,
+        "stddev": 0.2646,
+        "min": 0.5,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 124.3,
+        "stddev": 26.9162,
+        "min": 103.5,
+        "max": 154.7
+      },
+      "tokens": {
+        "mean": 36444.3333,
+        "stddev": 1823.5625,
+        "min": 35313,
+        "max": 38548
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.30",
+      "time_seconds": "+146.5",
+      "tokens": "+13381"
+    }
+  },
+  "notes": []
+}

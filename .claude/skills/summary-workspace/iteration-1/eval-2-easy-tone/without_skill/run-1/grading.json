@@ -1,0 +1,33 @@
+{
+  "eval_id": 2,
+  "eval_name": "easy-tone",
+  "run": "without_skill",
+  "summary": {
+    "pass_rate": 1.0,
+    "passed": 4,
+    "failed": 0,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "레포트 파일이 생성됨",
+      "passed": true,
+      "evidence": "report.md 파일 존재 확인"
+    },
+    {
+      "text": "유머·비유 표현 포함",
+      "passed": true,
+      "evidence": "이모지(💡🏢📈🎯), '황금기', '맹신은 금물!', '어마어마한' 등 친근한 표현. 💡 초보자 설명 섹션"
+    },
+    {
+      "text": "전문 용어 괄호 설명",
+      "passed": true,
+      "evidence": "시가총액(시총), D램(컴퓨터 단기 기억장치), 낸드(저장장치 핵심 부품), ETF(...) 등 괄호 설명 포함"
+    },
+    {
+      "text": "투자 유의사항 고지문 포함",
+      "passed": true,
+      "evidence": "마지막 줄: '*본 레포트는 정보 제공 목적이며 투자 권유가 아님.*'"
+    }
+  ]
+}

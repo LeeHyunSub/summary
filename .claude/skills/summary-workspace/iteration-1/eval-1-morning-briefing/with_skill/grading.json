@@ -1,0 +1,35 @@
+{
+  "eval_id": 1,
+  "eval_name": "morning-briefing",
+  "run": "with_skill",
+  "pass_count": 5,
+  "total_count": 5,
+  "pass_rate": 1.0,
+  "expectations": [
+    {
+      "text": "레포트 파일이 생성됨",
+      "passed": true,
+      "evidence": "report.md 파일 존재 확인 (117줄)"
+    },
+    {
+      "text": "삼성전자 뉴스 5건 포함",
+      "passed": true,
+      "evidence": "## 📊 삼성전자 뉴스 TOP 5 섹션에 ### 1~5 항목 모두 존재"
+    },
+    {
+      "text": "SK하이닉스 뉴스 5건 포함",
+      "passed": true,
+      "evidence": "## 💾 SK하이닉스 뉴스 TOP 5 섹션에 ### 1~5 항목 모두 존재"
+    },
+    {
+      "text": "출처 URL 포함",
+      "passed": true,
+      "evidence": "각 항목에 \"> 출처: [언론사명](URL) | 발행일: ...\" 형식으로 출처 표기"
+    },
+    {
+      "text": "투자 유의사항 고지문 포함",
+      "passed": true,
+      "evidence": "마지막 줄: \"> ⚠️ 본 레포트는 정보 제공 목적이며 투자 권유가 아닙니다.\""
+    }
+  ]
+}

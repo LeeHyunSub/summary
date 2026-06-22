@@ -1,0 +1,33 @@
+{
+  "eval_id": 3,
+  "eval_name": "slash-command",
+  "run": "without_skill",
+  "summary": {
+    "pass_rate": 0.5,
+    "passed": 2,
+    "failed": 2,
+    "total": 4
+  },
+  "expectations": [
+    {
+      "text": "레포트 파일이 생성됨",
+      "passed": true,
+      "evidence": "report.md 파일 존재 확인 (94줄, 4,353 bytes)"
+    },
+    {
+      "text": "두 회사 모두 포함",
+      "passed": true,
+      "evidence": "## 1. 삼성전자 + ## 2. SK하이닉스 섹션 모두 존재"
+    },
+    {
+      "text": "발행일 표기",
+      "passed": false,
+      "evidence": "항목별 '발행일:' 라벨 없음. 항목에 '출처:' 링크는 있으나 날짜 정보 미표기"
+    },
+    {
+      "text": "투자 유의사항 고지문 포함",
+      "passed": false,
+      "evidence": "레포트 마지막이 '*출처: 뉴스1, 더벨...*'로 마무리. 투자 유의사항 없음"
+    }
+  ]
+}

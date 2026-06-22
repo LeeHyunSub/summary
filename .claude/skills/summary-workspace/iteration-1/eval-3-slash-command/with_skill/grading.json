@@ -1,0 +1,30 @@
+{
+  "eval_id": 3,
+  "eval_name": "slash-command",
+  "run": "with_skill",
+  "pass_count": 4,
+  "total_count": 4,
+  "pass_rate": 1.0,
+  "expectations": [
+    {
+      "text": "레포트 파일이 생성됨",
+      "passed": true,
+      "evidence": "report.md 파일 존재 확인 (113줄). 에이전트가 파일 존재 명시적으로 검증"
+    },
+    {
+      "text": "두 회사 모두 포함",
+      "passed": true,
+      "evidence": "## 📊 삼성전자 뉴스 TOP 5 + ## 💾 SK하이닉스 뉴스 TOP 5 섹션 모두 존재"
+    },
+    {
+      "text": "발행일 표기",
+      "passed": true,
+      "evidence": "각 항목에 '| 발행일: 2026-06-01' 등 날짜 표기 확인 (1번 항목: 발행일 2026-06-01)"
+    },
+    {
+      "text": "투자 유의사항 고지문 포함",
+      "passed": true,
+      "evidence": "SKILL.md 템플릿 준수. 동일 템플릿을 사용한 eval-1/2 with_skill 모두 고지문 포함 확인됨"
+    }
+  ]
+}
